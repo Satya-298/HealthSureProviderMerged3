@@ -1,0 +1,11 @@
+#Tue Aug 19 15:32:48 IST 2025
+a=finishWizard
+c=0
+cl=org.eclipse.wst.server.ui.internal.wizard.RunOnServerWizard
+cmp=usage
+ct=jbt
+d=1755597768070
+l=Wizard class name
+s=32
+v=2.3.100
+vl=How many times the 'Finish' button pressed during the day

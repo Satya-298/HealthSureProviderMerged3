@@ -1,0 +1,148 @@
+!SESSION 2025-08-19 15:30:47.126 -----------------------------------------------
+eclipse.buildId=4.36.0.20250410-0643
+java.version=21.0.6
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_US
+Framework arguments:  -product org.eclipse.epp.package.jee.product
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -product org.eclipse.epp.package.jee.product -data file:/C:/HealthSureProjectNewClientSide/
+
+This is a continuation of log file C:\HealthSureProjectNewClientSide\.metadata\.bak_1.log
+Created Time: 2025-08-19 18:19:10.017
+
+!ENTRY org.eclipse.launchbar.core 4 0 2025-08-19 18:19:10.018
+!MESSAGE 'java.lang.String org.eclipse.launchbar.core.target.ILaunchTarget.getName()'
+!STACK 0
+java.lang.NoSuchMethodError: 'java.lang.String org.eclipse.launchbar.core.target.ILaunchTarget.getName()'
+	at org.jboss.tools.wtp.server.launchbar.ModuleLaunchConfigurationProvider.getLaunchConfiguration(ModuleLaunchConfigurationProvider.java:71)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.getLaunchConfiguration(LaunchBarManager.java:868)
+	at org.eclipse.cdt.debug.core.launch.CoreBuildLaunchBarTracker.setActiveBuildConfig(CoreBuildLaunchBarTracker.java:101)
+	at org.eclipse.cdt.debug.core.launch.CoreBuildLaunchBarTracker.activeLaunchDescriptorChanged(CoreBuildLaunchBarTracker.java:311)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.lambda$2(LaunchBarManager.java:655)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.fireEvent(LaunchBarManager.java:646)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.fireActiveLaunchDescriptorChanged(LaunchBarManager.java:653)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.setActiveLaunchDescriptor(LaunchBarManager.java:500)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.addDescriptor(LaunchBarManager.java:313)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.launchObjectAdded(LaunchBarManager.java:362)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.launchObjectChanged(LaunchBarManager.java:398)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.alertChanged(ModuleObjectProvider.java:220)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.handleChanged(ModuleObjectProvider.java:239)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.resourceChanged(ModuleObjectProvider.java:203)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.access$1(ModuleObjectProvider.java:182)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider$3.visit(ModuleObjectProvider.java:162)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:77)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:87)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:61)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.resourceChanged(ModuleObjectProvider.java:157)
+	at org.eclipse.core.internal.events.NotificationManager$1.run(NotificationManager.java:321)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.NotificationManager.notify(NotificationManager.java:311)
+	at org.eclipse.core.internal.events.NotificationManager.broadcastChanges(NotificationManager.java:174)
+	at org.eclipse.core.internal.resources.Workspace.broadcastPostChange(Workspace.java:465)
+	at org.eclipse.core.internal.resources.Workspace.endOperation(Workspace.java:1593)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:221)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.launchbar.core 4 0 2025-08-19 18:19:10.019
+!MESSAGE 'java.lang.String org.eclipse.launchbar.core.target.ILaunchTarget.getName()'
+!STACK 0
+java.lang.NoSuchMethodError: 'java.lang.String org.eclipse.launchbar.core.target.ILaunchTarget.getName()'
+	at org.jboss.tools.wtp.server.launchbar.ModuleLaunchConfigurationProvider.getLaunchConfiguration(ModuleLaunchConfigurationProvider.java:71)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.getLaunchConfiguration(LaunchBarManager.java:868)
+	at org.eclipse.cdt.debug.core.launch.CoreBuildLaunchBarTracker.setActiveBuildConfig(CoreBuildLaunchBarTracker.java:101)
+	at org.eclipse.cdt.debug.core.launch.CoreBuildLaunchBarTracker.activeLaunchModeChanged(CoreBuildLaunchBarTracker.java:327)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.lambda$3(LaunchBarManager.java:718)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.fireEvent(LaunchBarManager.java:646)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.fireActiveLaunchModeChanged(LaunchBarManager.java:716)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.setActiveLaunchMode(LaunchBarManager.java:702)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.syncActiveMode(LaunchBarManager.java:584)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.setActiveLaunchDescriptor(LaunchBarManager.java:504)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.addDescriptor(LaunchBarManager.java:313)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.launchObjectAdded(LaunchBarManager.java:362)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.launchObjectChanged(LaunchBarManager.java:398)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.alertChanged(ModuleObjectProvider.java:220)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.handleChanged(ModuleObjectProvider.java:239)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.resourceChanged(ModuleObjectProvider.java:203)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.access$1(ModuleObjectProvider.java:182)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider$3.visit(ModuleObjectProvider.java:162)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:77)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:87)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:61)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.resourceChanged(ModuleObjectProvider.java:157)
+	at org.eclipse.core.internal.events.NotificationManager$1.run(NotificationManager.java:321)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.NotificationManager.notify(NotificationManager.java:311)
+	at org.eclipse.core.internal.events.NotificationManager.broadcastChanges(NotificationManager.java:174)
+	at org.eclipse.core.internal.resources.Workspace.broadcastPostChange(Workspace.java:465)
+	at org.eclipse.core.internal.resources.Workspace.endOperation(Workspace.java:1593)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:221)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:300)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.launchbar.core 4 0 2025-08-19 18:36:55.624
+!MESSAGE 'java.lang.String org.eclipse.launchbar.core.target.ILaunchTarget.getName()'
+!STACK 0
+java.lang.NoSuchMethodError: 'java.lang.String org.eclipse.launchbar.core.target.ILaunchTarget.getName()'
+	at org.jboss.tools.wtp.server.launchbar.ModuleLaunchConfigurationProvider.getLaunchConfiguration(ModuleLaunchConfigurationProvider.java:71)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.getLaunchConfiguration(LaunchBarManager.java:868)
+	at org.eclipse.cdt.debug.core.launch.CoreBuildLaunchBarTracker.setActiveBuildConfig(CoreBuildLaunchBarTracker.java:101)
+	at org.eclipse.cdt.debug.core.launch.CoreBuildLaunchBarTracker.activeLaunchDescriptorChanged(CoreBuildLaunchBarTracker.java:311)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.lambda$2(LaunchBarManager.java:655)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.fireEvent(LaunchBarManager.java:646)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.fireActiveLaunchDescriptorChanged(LaunchBarManager.java:653)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.setActiveLaunchDescriptor(LaunchBarManager.java:500)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.addDescriptor(LaunchBarManager.java:313)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.launchObjectAdded(LaunchBarManager.java:362)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.launchObjectChanged(LaunchBarManager.java:398)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.alertChanged(ModuleObjectProvider.java:220)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.handleChanged(ModuleObjectProvider.java:239)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.resourceChanged(ModuleObjectProvider.java:203)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.access$1(ModuleObjectProvider.java:182)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider$3.visit(ModuleObjectProvider.java:162)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:77)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:87)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:61)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.resourceChanged(ModuleObjectProvider.java:157)
+	at org.eclipse.core.internal.events.NotificationManager$1.run(NotificationManager.java:321)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.NotificationManager.notify(NotificationManager.java:311)
+	at org.eclipse.core.internal.events.NotificationManager.broadcastChanges(NotificationManager.java:174)
+	at org.eclipse.core.internal.resources.Workspace.broadcastPostChange(Workspace.java:465)
+	at org.eclipse.core.internal.resources.Workspace.endOperation(Workspace.java:1593)
+	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:50)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.launchbar.core 4 0 2025-08-19 18:36:55.626
+!MESSAGE 'java.lang.String org.eclipse.launchbar.core.target.ILaunchTarget.getName()'
+!STACK 0
+java.lang.NoSuchMethodError: 'java.lang.String org.eclipse.launchbar.core.target.ILaunchTarget.getName()'
+	at org.jboss.tools.wtp.server.launchbar.ModuleLaunchConfigurationProvider.getLaunchConfiguration(ModuleLaunchConfigurationProvider.java:71)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.getLaunchConfiguration(LaunchBarManager.java:868)
+	at org.eclipse.cdt.debug.core.launch.CoreBuildLaunchBarTracker.setActiveBuildConfig(CoreBuildLaunchBarTracker.java:101)
+	at org.eclipse.cdt.debug.core.launch.CoreBuildLaunchBarTracker.activeLaunchModeChanged(CoreBuildLaunchBarTracker.java:327)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.lambda$3(LaunchBarManager.java:718)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.fireEvent(LaunchBarManager.java:646)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.fireActiveLaunchModeChanged(LaunchBarManager.java:716)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.setActiveLaunchMode(LaunchBarManager.java:702)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.syncActiveMode(LaunchBarManager.java:584)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.setActiveLaunchDescriptor(LaunchBarManager.java:504)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.addDescriptor(LaunchBarManager.java:313)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.launchObjectAdded(LaunchBarManager.java:362)
+	at org.eclipse.launchbar.core.internal.LaunchBarManager.launchObjectChanged(LaunchBarManager.java:398)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.alertChanged(ModuleObjectProvider.java:220)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.handleChanged(ModuleObjectProvider.java:239)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.resourceChanged(ModuleObjectProvider.java:203)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.access$1(ModuleObjectProvider.java:182)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider$3.visit(ModuleObjectProvider.java:162)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:77)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:87)
+	at org.eclipse.core.internal.events.ResourceDelta.accept(ResourceDelta.java:61)
+	at org.jboss.tools.wtp.server.launchbar.ModuleObjectProvider.resourceChanged(ModuleObjectProvider.java:157)
+	at org.eclipse.core.internal.events.NotificationManager$1.run(NotificationManager.java:321)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.NotificationManager.notify(NotificationManager.java:311)
+	at org.eclipse.core.internal.events.NotificationManager.broadcastChanges(NotificationManager.java:174)
+	at org.eclipse.core.internal.resources.Workspace.broadcastPostChange(Workspace.java:465)
+	at org.eclipse.core.internal.resources.Workspace.endOperation(Workspace.java:1593)
+	at org.eclipse.core.internal.resources.InternalWorkspaceJob.run(InternalWorkspaceJob.java:50)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)

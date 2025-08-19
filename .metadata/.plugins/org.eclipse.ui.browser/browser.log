@@ -1,0 +1,72 @@
+
+Aug 19, 2025 14:14:10.30 NEW SESSION
+Aug 19, 2025 14:14:10.31 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 19, 2025 14:14:10.31 I0000 00:00:1755593050.290519   20192 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 19, 2025 14:14:10.68 [10288:6736:0819/141410.679:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:14:11.66 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 19, 2025 14:14:11.67 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 19, 2025 14:14:36.80 [10288:6736:0819/141436.802:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:15:33.48 [10288:6736:0819/141533.480:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:17:03.61 [10288:6736:0819/141703.615:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:20:59.53 [10288:6736:0819/142059.527:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:25:34.94 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 19, 2025 14:25:34.94 I0000 00:00:1755593734.943156   19200 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 19, 2025 14:25:35.39 [21124:7092:0819/142535.390:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:25:36.06 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 19, 2025 14:25:36.06 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 19, 2025 14:26:03.27 [21124:7092:0819/142603.276:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:26:48.26 [21124:7092:0819/142648.268:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:28:17.24 [21124:7092:0819/142817.239:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: QUOTA_EXCEEDED
+Aug 19, 2025 14:31:14.21 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 19, 2025 14:31:14.21 I0000 00:00:1755594074.218028   11704 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 19, 2025 14:31:14.49 [25540:3700:0819/143114.498:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:31:15.82 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 19, 2025 14:31:15.86 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 19, 2025 14:31:44.50 [25540:3700:0819/143144.499:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:32:44.01 [25540:3700:0819/143244.014:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:34:27.72 [25540:3700:0819/143427.727:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:40:39.26 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 19, 2025 14:40:39.26 I0000 00:00:1755594639.266579   21100 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 19, 2025 14:40:39.57 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 19, 2025 14:40:39.67 [20256:22224:0819/144039.670:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:40:40.13 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+
+Aug 19, 2025 14:44:11.91 NEW SESSION
+Aug 19, 2025 14:44:11.92 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 19, 2025 14:44:11.92 I0000 00:00:1755594851.913719   25444 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 19, 2025 14:44:12.26 [13368:17400:0819/144412.267:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:44:12.30 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 19, 2025 14:44:13.20 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 19, 2025 14:44:37.54 [13368:17400:0819/144437.545:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:45:20.23 [13368:17400:0819/144520.236:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:47:01.79 [13368:17400:0819/144701.794:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:51:19.80 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 19, 2025 14:51:19.81 I0000 00:00:1755595279.809160   20092 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 19, 2025 14:51:20.22 [15532:9328:0819/145120.223:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:51:21.18 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 19, 2025 14:51:21.19 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 19, 2025 14:51:44.92 [15532:9328:0819/145144.929:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:52:40.43 [15532:9328:0819/145240.433:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:54:39.12 [15532:9328:0819/145439.123:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 14:58:00.49 [15532:9328:0819/145800.498:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 15:02:49.51 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 19, 2025 15:02:49.51 I0000 00:00:1755595969.518427    2120 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 19, 2025 15:02:49.93 [15260:6932:0819/150249.936:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 15:02:50.09 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 19, 2025 15:02:50.09 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 19, 2025 15:03:11.78 [15260:6932:0819/150311.780:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 15:04:10.97 [15260:6932:0819/150410.976:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 15:05:45.26 [15260:6932:0819/150545.267:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 15:08:52.44 [15260:6932:0819/150852.447:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 15:14:52.66 [15260:6932:0819/151452.661:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+
+Aug 19, 2025 15:19:17.33 NEW SESSION
+Aug 19, 2025 15:19:17.34 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+Aug 19, 2025 15:19:17.34 I0000 00:00:1755596957.331967   23452 voice_transcription.cc:58] Registering VoiceTranscriptionCapability
+Aug 19, 2025 15:19:17.68 [17816:12808:0819/151917.684:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 15:19:19.23 Created TensorFlow Lite XNNPACK delegate for CPU.
+Aug 19, 2025 15:19:19.29 Attempting to use a delegate that only supports static-sized tensors with a graph that has dynamic-sized tensors (tensor#-1 is a dynamic-sized tensor).
+Aug 19, 2025 15:19:41.20 [17816:12808:0819/151941.197:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 15:20:40.51 [17816:12808:0819/152040.516:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 15:22:13.28 [17816:12808:0819/152213.286:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+Aug 19, 2025 15:25:37.45 [17816:12808:0819/152537.444:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
